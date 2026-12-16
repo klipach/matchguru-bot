@@ -104,8 +104,8 @@ github.com/stretchr/objx v0.5.3/go.mod h1:rDQraq+vQZU7Fde9LOZLr8Tax6zZvy4kuNKF+Q
 github.com/stretchr/testify v1.3.0/go.mod h1:M5WIy9Dh21IEIfnGCwXGc5bZfKNJtfHm1UVUgZn+9EI=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
-github.com/tmc/langchaingo v0.1.16 h1:mitygTdlONhGAvQUXzQPGFUlQpjlfdOYBPs51HdUVtI=
-github.com/tmc/langchaingo v0.1.16/go.mod h1:ql3/i7xX4//B5q3LQ0sjLnorsY2niME4MSCJgz5VTso=
+github.com/tmc/langchaingo v0.1.17 h1:/cX8VoqWcDnfIV4jqphHqX9tRT1RYvPEdspR3NhkVd8=
+github.com/tmc/langchaingo v0.1.17/go.mod h1:L76vco4Slaz/X9P3G2zNhaBOLiYjeB5YVteS9ZTqLhc=
 github.com/valyala/bytebufferpool v1.0.0 h1:GqA5TC/0021Y/b9FG4Oi9Mr3q7XYx6KllzawFIhcdPw=
 github.com/valyala/bytebufferpool v1.0.0/go.mod h1:6bBcMArwyJ5K/AmCkWv1jt77kVWyCJ6HpOuEn7z0Csc=
 github.com/yuin/goldmark v1.4.13/go.mod h1:6yULJ656Px+3vBD8DxQVa3kxgyrAnzto9xy5taEt/CY=
