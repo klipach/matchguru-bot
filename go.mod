@@ -9,7 +9,7 @@ require (
 	firebase.google.com/go/v4 v4.23.0
 	github.com/GoogleCloudPlatform/functions-framework-go v1.9.3
 	github.com/stretchr/testify v1.12.1
-	github.com/tmc/langchaingo v0.1.16
+	github.com/tmc/langchaingo v0.1.17
 	google.golang.org/api v0.318.0
 )
 
